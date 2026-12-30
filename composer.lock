@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "52ad201ce18d9fce976ada86bb987514",
+    "content-hash": "adebbb42d596ae6fef676688410de878",
     "packages": [
         {
             "name": "brick/varexporter",
@@ -7267,20 +7267,20 @@
         },
         {
             "name": "webware/webware-tools",
-            "version": "1.0.0-beta.10",
+            "version": "2.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webinertia/webware-tools.git",
-                "reference": "6c3a2bec8ade6ea1790ac7a9f53a4c8d4db6a830"
+                "reference": "88167b8383e1c99cc57d8044b68d65f03086c832"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/6c3a2bec8ade6ea1790ac7a9f53a4c8d4db6a830",
-                "reference": "6c3a2bec8ade6ea1790ac7a9f53a4c8d4db6a830",
+                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/88167b8383e1c99cc57d8044b68d65f03086c832",
+                "reference": "88167b8383e1c99cc57d8044b68d65f03086c832",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.4.0 || ~8.5.0"
+                "php": "~8.4.1 || ~8.5.0 || ~8.6.0"
             },
             "require-dev": {
                 "roave/security-advisories": "dev-master"
@@ -7305,9 +7305,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webinertia/webware-tools/issues",
-                "source": "https://github.com/webinertia/webware-tools/tree/1.0.0-beta.10"
+                "source": "https://github.com/webinertia/webware-tools/tree/2.1.7"
             },
-            "time": "2026-10-07T20:10:03+00:00"
+            "time": "2026-12-30T00:41:35+00:00",
+            "published-time": "2026-12-30T00:41:54+00:00"
         }
     ],
     "aliases": [],
@@ -7326,5 +7327,5 @@
     "platform-overrides": {
         "php": "8.4.99"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
